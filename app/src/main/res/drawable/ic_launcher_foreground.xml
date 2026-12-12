@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo "Quem Gastou?": cartão com interrogação e as 4 pessoas -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- cartão -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,32 H78 A6,6 0 0 1 84,38 V70 A6,6 0 0 1 78,76 H30 A6,6 0 0 1 24,70 V38 A6,6 0 0 1 30,32 Z" />
+    <!-- chip -->
+    <path android:fillColor="#EF9F27"
+        android:pathData="M32,39 H41 A1.5,1.5 0 0 1 42.5,40.5 V45 A1.5,1.5 0 0 1 41,46.5 H32 A1.5,1.5 0 0 1 30.5,45 V40.5 A1.5,1.5 0 0 1 32,39 Z" />
+    <!-- interrogação -->
+    <path android:strokeColor="#3C3489" android:strokeWidth="2.8"
+        android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M68.5,44 C68.5,37.5 77.5,37.5 77.5,44 C77.5,48 73,48.8 73,53" />
+    <path android:fillColor="#3C3489"
+        android:pathData="M71.3,57.8 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0 Z" />
+    <!-- as 4 pessoas -->
+    <path android:fillColor="#7F77DD" android:strokeColor="#FFFFFF" android:strokeWidth="1.7"
+        android:pathData="M30.9,64.9 a6.1,6.1 0 1,0 12.2,0 a6.1,6.1 0 1,0 -12.2,0 Z" />
+    <path android:fillColor="#1D9E75" android:strokeColor="#FFFFFF" android:strokeWidth="1.7"
+        android:pathData="M39.74,64.9 a6.1,6.1 0 1,0 12.2,0 a6.1,6.1 0 1,0 -12.2,0 Z" />
+    <path android:fillColor="#D85A30" android:strokeColor="#FFFFFF" android:strokeWidth="1.7"
+        android:pathData="M48.58,64.9 a6.1,6.1 0 1,0 12.2,0 a6.1,6.1 0 1,0 -12.2,0 Z" />
+    <path android:fillColor="#D4537E" android:strokeColor="#FFFFFF" android:strokeWidth="1.7"
+        android:pathData="M57.42,64.9 a6.1,6.1 0 1,0 12.2,0 a6.1,6.1 0 1,0 -12.2,0 Z" />
+</vector>
